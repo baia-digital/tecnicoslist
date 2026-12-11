@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ee">
+    <meta name="description" content="Consulte a agenda de ensaios das escolas de samba.">
+    <title>Agenda de Ensaios — Técnicoslist</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__inner">
+        <a class="wordmark" href="#" aria-label="Técnicoslist, início">
+          <span class="wordmark__mark" aria-hidden="true">T</span>
+          <span>TÉCNICOSLIST</span>
+        </a>
+        <span class="masthead__note">TEMPORADA DE ENSAIOS</span>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">SAMBA SE MARCA NA AGENDA</p>
+        <h1 id="page-title">Agenda de <span>ensaios</span></h1>
+        <p class="intro__copy">A programação das escolas, organizada para você não perder o compasso.</p>
+      </section>
+
+      <section class="agenda" aria-label="Programação de ensaios">
+        <div class="agenda__top">
+          <div class="view-switch" role="group" aria-label="Forma de visualizar a agenda">
+            <button class="view-switch__button is-active" type="button" data-view="agenda" aria-pressed="true">Agenda</button>
+            <button class="view-switch__button" type="button" data-view="schools" aria-pressed="false">Escolas</button>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+
+        <div class="filters">
+          <label class="search">
+            <span class="sr-only">Buscar escola</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+            <input id="search" type="search" placeholder="Buscar escola ou apelido" autocomplete="off">
+          </label>
+          <label class="group-filter">
+            <span class="sr-only">Filtrar por grupo</span>
+            <select id="group-filter">
+              <option value="">Todos os grupos</option>
+            </select>
+          </label>
+          <button class="favorites-filter" id="favorites-filter" type="button" aria-pressed="false">
+            <span aria-hidden="true">☆</span>
+            <span>Favoritas</span>
+          </button>
+        </div>
+
+        <div class="agenda__list" id="agenda-list" aria-live="polite" aria-busy="true">
+          <p class="message">Carregando programação…</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>TÉCNICOSLIST</span>
+      <span>Feito para quem vive o samba.</span>
+    </footer>
+  </body>
+</html>
