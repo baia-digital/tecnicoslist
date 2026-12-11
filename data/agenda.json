@@ -1,0 +1,521 @@
+[
+  {
+    "data": "2026-12-19",
+    "hora": "18:25",
+    "agremiacao": "UNIDOS DE SANTA BÁRBARA",
+    "apelido": "SANTA BÁRBARA",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "preto",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2026-12-19",
+    "hora": "19:20",
+    "agremiacao": "X-9 PAULISTANA",
+    "apelido": "X-9",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "verde",
+    "cor_secundaria": "vermelho",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2026-12-19",
+    "hora": "20:15",
+    "agremiacao": "UNIDOS DE SÃO LUCAS",
+    "apelido": "SÃO LUCAS",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "preto",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2026-12-19",
+    "hora": "21:10",
+    "agremiacao": "UNIDOS DE VILA MARIA",
+    "apelido": "VILA MARIA",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "verde",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2026-12-19",
+    "hora": "22:10",
+    "agremiacao": "NENÊ DE VILA MATILDE",
+    "apelido": "NENÊ",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2026-12-19",
+    "hora": "23:05",
+    "agremiacao": "UNIDOS DO PERUCHE",
+    "apelido": "PERUCHE",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "verde",
+    "cor_secundaria": "amarelo",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2026-12-19",
+    "hora": "00:00",
+    "agremiacao": "BRINCO DA MARQUESA",
+    "apelido": "BRINCO",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-08",
+    "hora": "20:30",
+    "agremiacao": "IMPERATRIZ DA PAULICEIA",
+    "apelido": "PAULICEIA",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-08",
+    "hora": "21:30",
+    "agremiacao": "MANCHA VERDE",
+    "apelido": "MANCHA",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "verde",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-08",
+    "hora": "22:30",
+    "agremiacao": "PRIMEIRA DA CIDADE LÍDER",
+    "apelido": "LÍDER",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "azul",
+    "cor_secundaria": "amarelo",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "17:30",
+    "agremiacao": "DOM BOSCO DE ITAQUERA",
+    "apelido": "DOM BOSCO",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "amarelo",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "18:35",
+    "agremiacao": "COLORADO DO BRÁS",
+    "apelido": "COLORADO",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "19:40",
+    "agremiacao": "IMPÉRIO DE CASA VERDE",
+    "apelido": "IMPÉRIO",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "20:45",
+    "agremiacao": "MOCIDADE ALEGRE",
+    "apelido": "MOCIDADE",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "verde",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "21:50",
+    "agremiacao": "GAVIÕES DA FIEL",
+    "apelido": "GAVIÕES",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "preto",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "22:55",
+    "agremiacao": "BARROCA ZONA SUL",
+    "apelido": "BARROCA",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "rosa",
+    "cor_secundaria": "verde",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-09",
+    "hora": "00:00",
+    "agremiacao": "ROSAS DE OURO",
+    "apelido": "ROSAS",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "rosa",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-10",
+    "hora": "17:30",
+    "agremiacao": "ÁGUIA DE OURO",
+    "apelido": "ÁGUIA",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco", 
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-10",
+    "hora": "18:35",
+    "agremiacao": "ACADÊMICOS DO TUCURUVI",
+    "apelido": "TUCURUVI",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "azul",
+    "cor_secundaria": "amarelo",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-10",
+    "hora": "19:40",
+    "agremiacao": "VAI-VAI",
+    "apelido": "VAI-VAI",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "preto",  
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-10",
+    "hora": "20:45",
+    "agremiacao": "INDEPENDENTE TRICOLOR",
+    "apelido": "INDEPENDENTE",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "vermelho", 
+    "cor_secundaria": "preto",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-10",
+    "hora": "21:45",
+    "agremiacao": "CAMISA 12",
+    "apelido": "CAMISA 12",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "preto",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-15",
+    "hora": "20:30",
+    "agremiacao": "TORCIDA JOVEM",
+    "apelido": "JOVEM",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "branco",
+    "cor_secundaria": "preto",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-15",
+    "hora": "21:30",
+    "agremiacao": "X-9 PAULISTANA",
+    "apelido": "X-9",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "verde",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-15",
+    "hora": "22:30",
+    "agremiacao": "IMPERADOR DO IPIRANGA",
+    "apelido": "IMPERADOR",
+    "grupo": "ACESSO 2",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "17:30",
+    "agremiacao": "UNIDOS DE VILA MARIA",
+    "apelido": "VILA MARIA",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "verde",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "18:30",
+    "agremiacao": "INDEPENDENTE TRICOLOR",
+    "apelido": "INDEPENDENTE",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "preto",  
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "19:40",
+    "agremiacao": "MANCHA VERDE",
+    "apelido": "MANCHA",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "verde",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "20:45",
+    "agremiacao": "ESTRELA DO TERCEIRO MILÊNIO",
+    "apelido": "MILÊNIO",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "21:50",
+    "agremiacao": "TOM MAIOR",
+    "apelido": "TOM MAIOR",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "amarelo",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "22:55",
+    "agremiacao": "ROSAS DE OURO",
+    "apelido": "ROSAS",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "rosa",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-16",
+    "hora": "00:00",
+    "agremiacao": "CAMISA VERDE E BRANCO",
+    "apelido": "CAMISA",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "verde",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-17",
+    "hora": "17:30",
+    "agremiacao": "PÉROLA NEGRA",
+    "apelido": "PÉROLA",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-17",
+    "hora": "18:35",
+    "agremiacao": "ACADÊMICOS DO TATUAPÉ",
+    "apelido": "TATUAPÉ",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "azul",
+    "cor_secundaria": "amarelo",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-17",
+    "hora": "19:40",
+    "agremiacao": "DRAGÕES DA REAL",
+    "apelido": "DRAGÕES",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "preto",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-17",
+    "hora": "20:45",
+    "agremiacao": "MOCIDADE UNIDA DA MOOCA",
+    "apelido": "MUM",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "verde",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-17",
+    "hora": "21:50",
+    "agremiacao": "MORRO DA CASA VERDE",
+    "apelido": "MORRO",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "verde",
+    "cor_secundaria": "rosa",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-22",
+    "hora": "20:30",
+    "agremiacao": "DOM BOSCO DE ITAQUERA",
+    "apelido": "DOM BOSCO",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "amarelo",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-22",
+    "hora": "21:30",
+    "agremiacao": "VAI-VAI",
+    "apelido": "VAI-VAI",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "preto",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-22",
+    "hora": "22:35",
+    "agremiacao": "CAMISA VERDE E BRANCO",
+    "apelido": "CAMISA",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "verde",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "17:30",
+    "agremiacao": "ÁGUIA DE OURO",
+    "apelido": "ÁGUIA",
+    "grupo": "ACESSO 1",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "18:35",
+    "agremiacao": "ACADÊMICOS DO TUCURUVI",
+    "apelido": "TUCURUVI",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "azul",
+    "cor_secundaria": "amarelo",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "19:40",
+    "agremiacao": "IMPÉRIO DE CASA VERDE",
+    "apelido": "IMPÉRIO",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "20:45",
+    "agremiacao": "MOCIDADE ALEGRE",
+    "apelido": "MOCIDADE",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "verde",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "21:50",
+    "agremiacao": "GAVIÕES DA FIEL",
+    "apelido": "GAVIÕES",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "preto",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "22:55",
+    "agremiacao": "BARROCA ZONA SUL",
+    "apelido": "BARROCA",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "rosa",
+    "cor_secundaria": "verde",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-23",
+    "hora": "00:00",
+    "agremiacao": "MOCIDADE UNIDA DA MOOCA",
+    "apelido": "MUM",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "verde",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "17:30",
+    "agremiacao": "COLORADO DO BRÁS",
+    "apelido": "COLORADO",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "18:35",
+    "agremiacao": "ACADÊMICOS DO TATUAPÉ",
+    "apelido": "TATUAPÉ",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "azul",
+    "cor_secundaria": "branco",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "19:40",
+    "agremiacao": "DRAGÕES DA REAL",
+    "apelido": "DRAGÕES",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho", 
+    "cor_secundaria": "preto",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "20:45",
+    "agremiacao": "TOM MAIOR",
+    "apelido": "TOM MAIOR",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "amarelo",
+    "tipo": "GERAL"
+  },
+  {
+    "data": "2027-01-24",
+    "hora": "21:50",
+    "agremiacao": "ESTRELA DO TERCEIRO MILÊNIO",
+    "apelido": "MILÊNIO",
+    "grupo": "ESPECIAL",
+    "cor_predominante": "vermelho",
+    "cor_secundaria": "azul",
+    "tipo": "GERAL"
+  }
+]

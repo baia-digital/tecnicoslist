@@ -1,0 +1,5 @@
+# preparacao do ambiente
+
+python -m venv .myenv
+source ./.myenv/bin/activate
+
