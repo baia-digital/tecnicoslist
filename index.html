@@ -7,6 +7,8 @@
     <meta name="description" content="Consulte a agenda de ensaios das escolas de samba.">
     <title>Agenda de Ensaios — Técnicoslist</title>
     <link rel="stylesheet" href="css/style.css">
+    <script data-goatcounter="https://amsilva.goatcounter.com/count"
+            async src="https://gc.zgo.at/count.js"></script>
     <script src="js/app.js" defer></script>
   </head>
   <body>
@@ -29,9 +31,15 @@
 
       <section class="agenda" aria-label="Programação de ensaios">
         <div class="agenda__top">
-          <div class="view-switch" role="group" aria-label="Forma de visualizar a agenda">
-            <button class="view-switch__button is-active" type="button" data-view="agenda" aria-pressed="true">Agenda</button>
-            <button class="view-switch__button" type="button" data-view="schools" aria-pressed="false">Escolas</button>
+          <div class="agenda__controls">
+            <div class="view-switch" role="group" aria-label="Forma de visualizar a agenda">
+              <button class="view-switch__button is-active" type="button" data-view="agenda" aria-pressed="true">Agenda</button>
+              <button class="view-switch__button" type="button" data-view="schools" aria-pressed="false">Escolas</button>
+            </div>
+            <button class="favorites-filter" id="favorites-filter" type="button" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+              <span>Favoritas</span>
+            </button>
           </div>
           <p class="result-count" id="result-count" aria-live="polite"></p>
         </div>
@@ -48,10 +56,6 @@
               <option value="">Todos os grupos</option>
             </select>
           </label>
-          <button class="favorites-filter" id="favorites-filter" type="button" aria-pressed="false">
-            <span aria-hidden="true">☆</span>
-            <span>Favoritas</span>
-          </button>
         </div>
 
         <div class="agenda__list" id="agenda-list" aria-live="polite" aria-busy="true">
@@ -61,7 +65,10 @@
     </main>
 
     <footer class="footer">
-      <span>TÉCNICOSLIST|2.0.1</span>
+      <div class="footer__brand">
+        <span>TÉCNICOSLIST|2.0.1</span>
+        <div class="page-views" aria-label="Visualizações da página"></div>
+      </div>
       <span>3AIADIGITAL</span>
     </footer>
   </body>

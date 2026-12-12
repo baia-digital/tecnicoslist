@@ -27,6 +27,7 @@ const elements = {
 let events = [];
 let favorites = readFavorites();
 let activeView = readView();
+const dayOpenStates = new Map();
 
 function readFavorites() {
   try {
@@ -93,6 +94,14 @@ function formatDate(dateString) {
   };
 }
 
+function localDateKey() {
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = String(now.getMonth() + 1).padStart(2, "0");
+  const day = String(now.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
 function makeElement(tag, className, text) {
   const element = document.createElement(tag);
   if (className) element.className = className;
@@ -140,7 +149,7 @@ function addFavoriteButton(event) {
   return button;
 }
 
-function addEventCard(event, includeDate = false) {
+function addEventCard(event) {
   const card = makeElement("article", "event-card");
   const color = SCHOOL_COLORS[(event.cor_predominante || "").toLocaleLowerCase("pt-BR")];
   if (color) card.style.setProperty("--school-color", color);
@@ -150,21 +159,32 @@ function addEventCard(event, includeDate = false) {
   card.append(time);
 
   const details = makeElement("div", "event-details");
-  details.append(makeElement("h3", "event-name", event.apelido || event.agremiacao));
+  const titleLine = makeElement("div", "event-title-line");
+  titleLine.append(makeElement("h3", "event-name", event.apelido || event.agremiacao));
+  const labels = makeElement("div", "event-labels");
+  if (event.grupo) labels.append(makeElement("span", "tag", event.grupo));
+  if (event.tipo) labels.append(makeElement("span", "tag", event.tipo));
+  titleLine.append(labels);
+  details.append(titleLine);
   if (event.apelido && event.apelido !== event.agremiacao) {
     details.append(makeElement("p", "event-full-name", event.agremiacao));
   }
+  card.append(details, addFavoriteButton(event));
+  return card;
+}
 
-  const meta = makeElement("div", "event-meta");
-  if (includeDate) {
-    const dateTag = makeElement("span", "tag", formatDate(event.data).short);
-    dateTag.title = formatDate(event.data).full;
-    meta.append(dateTag);
-  }
-  if (event.grupo) meta.append(makeElement("span", "tag", event.grupo));
-  if (event.tipo) meta.append(makeElement("span", "tag", event.tipo));
-  if (meta.childElementCount) details.append(meta);
+function addSchoolEventCard(event) {
+  const card = makeElement("article", "event-card event-card--school");
+  const color = SCHOOL_COLORS[(event.cor_predominante || "").toLocaleLowerCase("pt-BR")];
+  if (color) card.style.setProperty("--school-color", color);
 
+  const details = makeElement("div", "event-details");
+  const date = formatDate(event.data);
+  details.append(makeElement("h3", "event-date-heading", `${date.weekday}, ${date.full}`));
+  const labels = makeElement("div", "event-labels");
+  if (event.grupo) labels.append(makeElement("span", "tag", event.grupo));
+  if (event.tipo) labels.append(makeElement("span", "tag", event.tipo));
+  details.append(labels);
   card.append(details, addFavoriteButton(event));
   return card;
 }
@@ -177,14 +197,18 @@ function renderAgenda(filtered) {
   }
 
   for (const [dateString, dayEvents] of byDate) {
-    const section = makeElement("section", "day-group");
+    const section = makeElement("details", "day-group");
     const date = formatDate(dateString);
-    const heading = makeElement("div", "section-heading");
+    section.open = dayOpenStates.has(dateString)
+      ? dayOpenStates.get(dateString)
+      : dateString >= localDateKey();
+    const heading = makeElement("summary", "section-heading");
     const title = makeElement("h2", "", `${date.weekday}, ${date.full}`);
     heading.append(title, makeElement("p", "", `${dayEvents.length} ${dayEvents.length === 1 ? "ensaio" : "ensaios"}`));
     const list = makeElement("div", "event-list");
     dayEvents.forEach((event) => list.append(addEventCard(event)));
     section.append(heading, list);
+    section.addEventListener("toggle", () => dayOpenStates.set(dateString, section.open));
     elements.list.append(section);
   }
 }
@@ -205,7 +229,7 @@ function renderSchools(filtered) {
       makeElement("p", "", `${schoolEvents.length} ${schoolEvents.length === 1 ? "ensaio" : "ensaios"}`),
     );
     const list = makeElement("div", "event-list");
-    schoolEvents.forEach((event) => list.append(addEventCard(event, true)));
+    schoolEvents.forEach((event) => list.append(addSchoolEventCard(event)));
     section.append(heading, list);
     elements.list.append(section);
   }
@@ -229,6 +253,33 @@ function render() {
 
   if (activeView === "agenda") renderAgenda(filtered);
   else renderSchools(filtered);
+}
+
+function setupVisitorCounter() {
+  const script = document.querySelector("script[data-goatcounter]");
+  const renderCounter = () => {
+    if (!window.goatcounter || typeof window.goatcounter.visit_count !== "function") return;
+    window.goatcounter.visit_count({
+      append: ".page-views",
+      type: "html",
+      no_branding: true,
+      attr: {
+        width: "48",
+        height: "16",
+        title: "Visualizações da página",
+      },
+      style: `
+        div { border: 0; background: transparent; color: #777a72; padding: 0; font: 500 9px system-ui; letter-spacing: .08em; }
+        #gcvc-for, #gcvc-by { display: none; }
+      `,
+    });
+  };
+
+  if (window.goatcounter && typeof window.goatcounter.visit_count === "function") {
+    renderCounter();
+  } else {
+    script?.addEventListener("load", renderCounter, { once: true });
+  }
 }
 
 function setView(view) {
@@ -271,4 +322,5 @@ elements.favorites.addEventListener("click", () => {
 });
 elements.viewButtons.forEach((button) => button.addEventListener("click", () => setView(button.dataset.view)));
 setView(activeView);
+setupVisitorCounter();
 loadAgenda();
